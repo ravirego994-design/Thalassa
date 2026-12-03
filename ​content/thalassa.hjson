@@ -1,3 +1,4 @@
+type: Planet
 localizedName: Thalassa
 mesh: {
   type: NoiseMesh
