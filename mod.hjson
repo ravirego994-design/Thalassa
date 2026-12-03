@@ -1,0 +1,6 @@
+name: "thalassa-mod"
+displayName: "Thalassa"
+author: "YourName"
+description: "Adds the verdant planet Thalassa to the solar system."
+version: "1.0"
+minGameVersion: "159"
