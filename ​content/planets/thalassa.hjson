@@ -25,7 +25,7 @@ cloudMesh: {
   thresh: 0.5
 }
 generator: {
-  type: SerpuloPlanetGenerator
+  type: mindustry.maps.planet.SerpuloPlanetGenerator
   alt: true
   baseseed: 325
   berylChance: 0.20
@@ -37,32 +37,29 @@ generator: {
   octaves: 1
   radMax: 620
   radMin: 225
-  persistance: 0.09
+  persistence: 0.09
   scl: 4.52
   waterOffset: 0.05
 }
 accessible: true
-sectorSize: 3
 alwaysUnlocked: true
-startSector: 183
 visible: true
 hasAtmosphere: true
 bloom: true
+sectorSize: 3
+startSector: 10
 orbitSpacing: 1
 solarSystem: sun
 parent: sun
 orbitRadius: 135
-drawOrbit: false
+drawOrbit: true
 tidalLock: false
 iconColor: 21A72F
 prebuildBase: true
 allowWaves: true
 allowWaveSimulation: true
 allowSectorInvasion: true
-allowLaunchToNumbered: false
+allowLaunchToNumbered: true
 clearSectorOnLose: true
 defaultCore: core-shard
-icon: drill
-hiddenItems: [
-  beryllium, tungsten, carbide
-]
+icon: planet
